@@ -114,7 +114,7 @@ Cada fila de `ventas` corresponde a un producto vendido. El importe total se cal
 ### 1. Clonar el repositorio
 
 ```bash
-git clone [https://github.com/paulalegre/RetailPro.git](https://github.com/paulalegre/RetailPro.git)
+git clone https://github.com/paulalegre/RetailPro.git
 cd RetailPro
 ```
 
